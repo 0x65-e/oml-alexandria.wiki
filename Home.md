@@ -1,4 +1,4 @@
-Welcome to the OML Alexandria wiki! OML Alexandria is a Visual Studio Code extension that provides language support for [Ontological Modeling Language (OML)](http://www.opencaesar.io/oml/), a language for defining systems engineering vocabularies and using them to describe systems. It is the first extension to support OML in popular browser-based editors like [Github Codespaces](https://github.com/features/codespaces), [gitpod.io](https://www.gitpod.io/), and [VSCode for the Web](https://vscode.dev/) by running the language server entirely in the extension.
+Welcome to the OML Alexandria wiki! OML Alexandria is a Visual Studio Code extension that provides language support for [Ontological Modeling Language (OML)](http://www.opencaesar.io/oml/), a language for defining systems engineering vocabularies and using them to describe systems. It is the first extension to support OML in popular browser-based editors like [Github Codespaces](https://github.com/features/codespaces), [gitpod.io](https://www.gitpod.io/), and [Coder](https://coder.com) by running the language server entirely in the extension.
 
 ## Getting Started
 
@@ -56,3 +56,7 @@ You can generate PlantUML diagrams from an OML file by selecting the "Generate U
 The "Generate UML" command is available in all the same places as the "Open in Diagram" command. You can also bind a custom keyboard shortcut to the `oml.generate.uml` command.
 
 Please note that this feature is experimental, and there may be cases where the generated PlantUML source does not correctly represent your OML ontology. It is always recommended that you inspect the generated PlantUML source thoroughly to ensure it corresponds to your expectations. If you wish to edit the generated PlantUML, you must first save the output as a file, which you can do through the Visual Studio Code editors.
+
+## Support for [vscode.dev](https://vscode.dev)
+
+OML Alexandria is not a web extension, and is not compatible with [vscode.dev](https://vscode.dev) (which includes [github.dev](https://github.dev) and any other VS Code for the Web instance).
